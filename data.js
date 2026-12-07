@@ -4,7 +4,7 @@
  */
 const POOL = {
   season: 2026,
-  updated: "2026-12-06",
+  updated: "2026-12-07",
   buyIn: { base: 20, perTd: 10 },
   rules: [
     "Buy in for everyone: $20 base + $10 per TD scored.",
@@ -61,7 +61,7 @@ const POOL = {
     { owner: "Desch", roster: [
       { slot: "RB",   name: "Corey Kiner",      id: "00-0040556", td: 1 },
       { slot: "RB",   name: "Will Shipley",     id: "00-0039746", td: 1 },
-      { slot: "WR",   name: "Darius Cooper",    id: "00-0040024", td: 4 },
+      { slot: "WR",   name: "Darius Cooper",    id: "00-0040024", td: 5 },
       { slot: "WR",   name: "Ashton Dulin",     id: "00-0035021", td: 1 },
       { slot: "TE",   name: "Jake Briningstool", id: "00-0040081", td: 0 },
       { slot: "TE",   name: "Jackson Meeks",    id: "00-0040390", td: 0 },
@@ -80,9 +80,9 @@ const POOL = {
     ]},
     { owner: "Seth", roster: [
       { slot: "RB",   name: "Eli Heidenreich", id: "00-0041490", td: 0 },
-      { slot: "RB",   name: "Devin Singletary", id: "00-0035250", td: 2 },
+      { slot: "RB",   name: "Devin Singletary", id: "00-0035250", td: 3 },
       { slot: "WR",   name: "CJ Daniels",      id: "00-0041399", td: 0 },
-      { slot: "WR",   name: "Reggie Virgil",   id: "00-0041070", td: 0 },
+      { slot: "WR",   name: "Reggie Virgil",   id: "00-0041070", td: 2 },
       { slot: "TE",   name: "Keleki Latu",     id: "00-0040363", td: 1 },
       { slot: "TE",   name: "Jack Endries",    id: "00-0041116", td: 1 },
       { slot: "Flex", name: "Josh Cuevas",     id: "00-0040887", td: 1 },
@@ -95,7 +95,7 @@ const POOL = {
       { slot: "WR",   name: "Derius Davis",  id: "00-0038573", td: 1 },
       { slot: "TE",   name: "Jelani Woods",  id: "00-0037755", td: 0 },
       { slot: "TE",   name: "Justin Joly",   id: "00-0041077", td: 0 },
-      { slot: "Flex", name: "Marlin Klein",  id: "00-0041472", td: 1 },
+      { slot: "Flex", name: "Marlin Klein",  id: "00-0041472", td: 2 },
       { slot: "Flex", name: "Cade Stover",   id: "00-0039359", td: 0 }
     ]},
     { owner: "Shaps", roster: [
@@ -114,7 +114,7 @@ const POOL = {
 // --- BEGIN SYNC (rewritten by scripts/sync.py; do not hand-edit) ---
 POOL.sync = {
   "source": "nflverse play_by_play_2026",
-  "ran": "2026-12-06T18:36:30+00:00",
+  "ran": "2026-12-07T23:40:55+00:00",
   "throughWeek": 13,
   "events": [
     {
@@ -403,6 +403,51 @@ POOL.sync = {
       "qtr": "3",
       "desc": "(5:20) 15-F.Mendoza pass short right to 80-I.Thomas for 19 yards, TOUCHDOWN.",
       "id": "00-0034365",
+      "kind": "pass"
+    },
+    {
+      "week": 13,
+      "game": "2026_13_HOU_PIT",
+      "team": "HOU",
+      "qtr": "3",
+      "desc": "(8:50) 7-C.Stroud pass short right to 83-M.Klein for 2 yards, TOUCHDOWN.",
+      "id": "00-0041472",
+      "kind": "pass"
+    },
+    {
+      "week": 13,
+      "game": "2026_13_PHI_ARI",
+      "team": "PHI",
+      "qtr": "3",
+      "desc": "(5:06) (Shotgun) 14-J.Milton pass deep middle to 80-D.Cooper for 21 yards, TOUCHDOWN.",
+      "id": "00-0040024",
+      "kind": "pass"
+    },
+    {
+      "week": 13,
+      "game": "2026_13_PHI_ARI",
+      "team": "ARI",
+      "qtr": "3",
+      "desc": "(1:46) (Shotgun) 15-K.Slovis pass deep right to 82-R.Virgil for 23 yards, TOUCHDOWN.",
+      "id": "00-0041070",
+      "kind": "pass"
+    },
+    {
+      "week": 13,
+      "game": "2026_13_PHI_ARI",
+      "team": "ARI",
+      "qtr": "4",
+      "desc": "(3:43) (Shotgun) 15-K.Slovis pass short left to 82-R.Virgil for 91 yards, TOUCHDOWN.",
+      "id": "00-0041070",
+      "kind": "pass"
+    },
+    {
+      "week": 13,
+      "game": "2026_13_SF_NYG",
+      "team": "NYG",
+      "qtr": "2",
+      "desc": "(2:11) 18-J.McCarthy pass short right to 26-D.Singletary for 5 yards, TOUCHDOWN.",
+      "id": "00-0035250",
       "kind": "pass"
     }
   ]
