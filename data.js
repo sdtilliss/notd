@@ -4,7 +4,7 @@
  */
 const POOL = {
   season: 2026,
-  updated: "2026-12-13",
+  updated: "2026-12-14",
   buyIn: { base: 20, perTd: 10 },
   rules: [
     "Buy in for everyone: $20 base + $10 per TD scored.",
@@ -69,7 +69,7 @@ const POOL = {
       { slot: "Flex", name: "EJ Jenkins",       id: "00-0038498", td: 0 }
     ]},
     { owner: "Lec", roster: [
-      { slot: "RB",   name: "Raheim Sanders", id: "00-0040466", td: 0 },
+      { slot: "RB",   name: "Raheim Sanders", id: "00-0040466", td: 2 },
       { slot: "RB",   name: "Tyler Badie",    id: "00-0037085", td: 0 },
       { slot: "WR",   name: "Ryan Miller",    id: "00-0038824", td: 1 },
       { slot: "WR",   name: "Jared Wayne",    id: "00-0038728", td: 0 },
@@ -85,7 +85,7 @@ const POOL = {
       { slot: "WR",   name: "Reggie Virgil",   id: "00-0041070", td: 2 },
       { slot: "TE",   name: "Keleki Latu",     id: "00-0040363", td: 1 },
       { slot: "TE",   name: "Jack Endries",    id: "00-0041116", td: 1 },
-      { slot: "Flex", name: "Josh Cuevas",     id: "00-0040887", td: 1 },
+      { slot: "Flex", name: "Josh Cuevas",     id: "00-0040887", td: 3 },
       { slot: "Flex", name: "Jeremy Ruckert",  id: "00-0037805", td: 1 }
     ]},
     { owner: "Jarett", roster: [
@@ -114,7 +114,7 @@ const POOL = {
 // --- BEGIN SYNC (rewritten by scripts/sync.py; do not hand-edit) ---
 POOL.sync = {
   "source": "nflverse play_by_play_2026",
-  "ran": "2026-12-13T01:54:04+00:00",
+  "ran": "2026-12-14T01:39:18+00:00",
   "throughWeek": 14,
   "events": [
     {
@@ -448,6 +448,42 @@ POOL.sync = {
       "qtr": "2",
       "desc": "(2:11) 18-J.McCarthy pass short right to 26-D.Singletary for 5 yards, TOUCHDOWN.",
       "id": "00-0035250",
+      "kind": "pass"
+    },
+    {
+      "week": 14,
+      "game": "2026_14_ATL_CLE",
+      "team": "CLE",
+      "qtr": "1",
+      "desc": "(8:48) 23-R.Sanders left end for 33 yards, TOUCHDOWN.",
+      "id": "00-0040466",
+      "kind": "rush"
+    },
+    {
+      "week": 14,
+      "game": "2026_14_ATL_CLE",
+      "team": "CLE",
+      "qtr": "2",
+      "desc": "(2:48) 23-R.Sanders left guard for 3 yards, TOUCHDOWN.",
+      "id": "00-0040466",
+      "kind": "rush"
+    },
+    {
+      "week": 14,
+      "game": "2026_14_TB_BAL",
+      "team": "BAL",
+      "qtr": "1",
+      "desc": "(8:42) 11-J.Brissett pass short right to 85-J.Cuevas for 4 yards, TOUCHDOWN. TB-45-J.Trotter was injured during the play.",
+      "id": "00-0040887",
+      "kind": "pass"
+    },
+    {
+      "week": 14,
+      "game": "2026_14_TB_BAL",
+      "team": "BAL",
+      "qtr": "4",
+      "desc": "(10:04) 11-J.Brissett pass short right to 85-J.Cuevas for 6 yards, TOUCHDOWN.",
+      "id": "00-0040887",
       "kind": "pass"
     }
   ]
