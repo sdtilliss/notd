@@ -114,7 +114,7 @@ const POOL = {
 // --- BEGIN SYNC (rewritten by scripts/sync.py; do not hand-edit) ---
 POOL.sync = {
   "source": "nflverse play_by_play_2026",
-  "ran": "2026-12-16T04:41:13+00:00",
+  "ran": "2026-12-16T19:49:54+00:00",
   "throughWeek": 14,
   "events": [
     {
