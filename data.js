@@ -4,7 +4,7 @@
  */
 const POOL = {
   season: 2026,
-  updated: "2026-12-17",
+  updated: "2026-12-18",
   buyIn: { base: 20, perTd: 10 },
   rules: [
     "Buy in for everyone: $20 base + $10 per TD scored.",
@@ -92,7 +92,7 @@ const POOL = {
       { slot: "RB",   name: "Jacob Saylors", id: "00-0038896", td: 0 },
       { slot: "RB",   name: "DJ Giddens",    id: "00-0040179", td: 0 },
       { slot: "WR",   name: "Nikko Remigio", id: "00-0038519", td: 0 },
-      { slot: "WR",   name: "Derius Davis",  id: "00-0038573", td: 1 },
+      { slot: "WR",   name: "Derius Davis",  id: "00-0038573", td: 2 },
       { slot: "TE",   name: "Jelani Woods",  id: "00-0037755", td: 0 },
       { slot: "TE",   name: "Justin Joly",   id: "00-0041077", td: 0 },
       { slot: "Flex", name: "Marlin Klein",  id: "00-0041472", td: 2 },
@@ -114,8 +114,8 @@ const POOL = {
 // --- BEGIN SYNC (rewritten by scripts/sync.py; do not hand-edit) ---
 POOL.sync = {
   "source": "nflverse play_by_play_2026",
-  "ran": "2026-12-17T16:21:22+00:00",
-  "throughWeek": 14,
+  "ran": "2026-12-18T16:06:56+00:00",
+  "throughWeek": 15,
   "events": [
     {
       "week": 1,
@@ -484,6 +484,15 @@ POOL.sync = {
       "qtr": "4",
       "desc": "(10:04) 11-J.Brissett pass short right to 85-J.Cuevas for 6 yards, TOUCHDOWN.",
       "id": "00-0040887",
+      "kind": "pass"
+    },
+    {
+      "week": 15,
+      "game": "2026_15_SF_LAC",
+      "team": "LAC",
+      "qtr": "4",
+      "desc": "(1:55) (Shotgun) 10-J.Herbert pass short middle to 12-D.Davis for 14 yards, TOUCHDOWN.",
+      "id": "00-0038573",
       "kind": "pass"
     }
   ]
