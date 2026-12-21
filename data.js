@@ -4,7 +4,7 @@
  */
 const POOL = {
   season: 2026,
-  updated: "2026-12-20",
+  updated: "2026-12-21",
   buyIn: { base: 20, perTd: 10 },
   rules: [
     "Buy in for everyone: $20 base + $10 per TD scored.",
@@ -50,7 +50,7 @@ const POOL = {
     ]},
     { owner: "Mitch", roster: [
       { slot: "RB",   name: "Kene Nwangwu",     id: "00-0036842", td: 0 },
-      { slot: "RB",   name: "Audric Estime",    id: "00-0039373", td: 2 },
+      { slot: "RB",   name: "Audric Estime",    id: "00-0039373", td: 4 },
       { slot: "WR",   name: "Laquon Treadwell", id: "00-0032951", td: 1 },
       { slot: "WR",   name: "Arian Smith",      id: "00-0040582", td: 0 },
       { slot: "TE",   name: "Colson Yankoff",  id: "00-0039686", td: 0 },
@@ -69,7 +69,7 @@ const POOL = {
       { slot: "Flex", name: "EJ Jenkins",       id: "00-0038498", td: 0 }
     ]},
     { owner: "Lec", roster: [
-      { slot: "RB",   name: "Raheim Sanders", id: "00-0040466", td: 2 },
+      { slot: "RB",   name: "Raheim Sanders", id: "00-0040466", td: 3 },
       { slot: "RB",   name: "Tyler Badie",    id: "00-0037085", td: 0 },
       { slot: "WR",   name: "Ryan Miller",    id: "00-0038824", td: 1 },
       { slot: "WR",   name: "Jared Wayne",    id: "00-0038728", td: 0 },
@@ -82,7 +82,7 @@ const POOL = {
       { slot: "RB",   name: "Eli Heidenreich", id: "00-0041490", td: 0 },
       { slot: "RB",   name: "Devin Singletary", id: "00-0035250", td: 3 },
       { slot: "WR",   name: "CJ Daniels",      id: "00-0041399", td: 0 },
-      { slot: "WR",   name: "Reggie Virgil",   id: "00-0041070", td: 2 },
+      { slot: "WR",   name: "Reggie Virgil",   id: "00-0041070", td: 3 },
       { slot: "TE",   name: "Keleki Latu",     id: "00-0040363", td: 1 },
       { slot: "TE",   name: "Jack Endries",    id: "00-0041116", td: 1 },
       { slot: "Flex", name: "Josh Cuevas",     id: "00-0040887", td: 3 },
@@ -114,7 +114,7 @@ const POOL = {
 // --- BEGIN SYNC (rewritten by scripts/sync.py; do not hand-edit) ---
 POOL.sync = {
   "source": "nflverse play_by_play_2026",
-  "ran": "2026-12-20T15:36:31+00:00",
+  "ran": "2026-12-21T19:43:25+00:00",
   "throughWeek": 15,
   "events": [
     {
@@ -484,6 +484,42 @@ POOL.sync = {
       "qtr": "4",
       "desc": "(10:04) 11-J.Brissett pass short right to 85-J.Cuevas for 6 yards, TOUCHDOWN.",
       "id": "00-0040887",
+      "kind": "pass"
+    },
+    {
+      "week": 15,
+      "game": "2026_15_CLE_NYG",
+      "team": "CLE",
+      "qtr": "2",
+      "desc": "(8:37) 70-Z.Zinter reported in as eligible. 23-R.Sanders left guard for 1 yard, TOUCHDOWN.",
+      "id": "00-0040466",
+      "kind": "rush"
+    },
+    {
+      "week": 15,
+      "game": "2026_15_NO_TB",
+      "team": "NO",
+      "qtr": "3",
+      "desc": "(4:09) 66-W.Sherman reported in as eligible. 30-A.Estime right tackle for 46 yards, TOUCHDOWN.",
+      "id": "00-0039373",
+      "kind": "rush"
+    },
+    {
+      "week": 15,
+      "game": "2026_15_NO_TB",
+      "team": "NO",
+      "qtr": "4",
+      "desc": "(1:50) (Shotgun) 30-A.Estime right guard for 2 yards, TOUCHDOWN.",
+      "id": "00-0039373",
+      "kind": "rush"
+    },
+    {
+      "week": 15,
+      "game": "2026_15_NYJ_ARI",
+      "team": "ARI",
+      "qtr": "4",
+      "desc": "(8:25) 19-C.Beck pass short left to 82-R.Virgil for 2 yards, TOUCHDOWN.",
+      "id": "00-0041070",
       "kind": "pass"
     },
     {
