@@ -4,7 +4,7 @@
  */
 const POOL = {
   season: 2026,
-  updated: "2026-12-27",
+  updated: "2026-12-28",
   buyIn: { base: 20, perTd: 10 },
   rules: [
     "Buy in for everyone: $20 base + $10 per TD scored.",
@@ -39,7 +39,7 @@ const POOL = {
       { slot: "Flex", name: "Ko Kieft",              id: "00-0037311", td: 0 }
     ]},
     { owner: "Tilly", roster: [
-      { slot: "RB",   name: "Ameer Abdullah",    id: "00-0032104", td: 0 },
+      { slot: "RB",   name: "Ameer Abdullah",    id: "00-0032104", td: 1 },
       { slot: "RB",   name: "Ronnie Rivers",     id: "00-0037557", td: 0 },
       { slot: "WR",   name: "Dohnte Meyers",     id: "00-0040785", td: 1 },
       { slot: "WR",   name: "CJ Williams",       id: "00-0041106", td: 0 },
@@ -50,7 +50,7 @@ const POOL = {
     ]},
     { owner: "Mitch", roster: [
       { slot: "RB",   name: "Kene Nwangwu",     id: "00-0036842", td: 0 },
-      { slot: "RB",   name: "Audric Estime",    id: "00-0039373", td: 4 },
+      { slot: "RB",   name: "Audric Estime",    id: "00-0039373", td: 6 },
       { slot: "WR",   name: "Laquon Treadwell", id: "00-0032951", td: 1 },
       { slot: "WR",   name: "Arian Smith",      id: "00-0040582", td: 0 },
       { slot: "TE",   name: "Colson Yankoff",  id: "00-0039686", td: 0 },
@@ -114,7 +114,7 @@ const POOL = {
 // --- BEGIN SYNC (rewritten by scripts/sync.py; do not hand-edit) ---
 POOL.sync = {
   "source": "nflverse play_by_play_2026",
-  "ran": "2026-12-27T16:51:14+00:00",
+  "ran": "2026-12-28T20:40:51+00:00",
   "throughWeek": 16,
   "events": [
     {
@@ -529,6 +529,33 @@ POOL.sync = {
       "qtr": "4",
       "desc": "(1:55) (Shotgun) 10-J.Herbert pass short middle to 12-D.Davis for 14 yards, TOUCHDOWN.",
       "id": "00-0038573",
+      "kind": "pass"
+    },
+    {
+      "week": 16,
+      "game": "2026_16_ARI_NO",
+      "team": "NO",
+      "qtr": "1",
+      "desc": "(4:29) (No Huddle) 30-A.Estime right guard for 3 yards, TOUCHDOWN.",
+      "id": "00-0039373",
+      "kind": "rush"
+    },
+    {
+      "week": 16,
+      "game": "2026_16_ARI_NO",
+      "team": "NO",
+      "qtr": "4",
+      "desc": "(11:15) 30-A.Estime left guard for 1 yard, TOUCHDOWN.",
+      "id": "00-0039373",
+      "kind": "rush"
+    },
+    {
+      "week": 16,
+      "game": "2026_16_JAX_DAL",
+      "team": "JAX",
+      "qtr": "4",
+      "desc": "(12:03) (Shotgun) 16-T.Lawrence pass short middle to 20-A.Abdullah for 7 yards, TOUCHDOWN.",
+      "id": "00-0032104",
       "kind": "pass"
     }
   ]
