@@ -4,7 +4,7 @@
  */
 const POOL = {
   season: 2026,
-  updated: "2026-12-30",
+  updated: "2026-12-31",
   buyIn: { base: 20, perTd: 10 },
   rules: [
     "Buy in for everyone: $20 base + $10 per TD scored.",
@@ -114,7 +114,7 @@ const POOL = {
 // --- BEGIN SYNC (rewritten by scripts/sync.py; do not hand-edit) ---
 POOL.sync = {
   "source": "nflverse play_by_play_2026",
-  "ran": "2026-12-30T21:31:12+00:00",
+  "ran": "2026-12-31T17:45:44+00:00",
   "throughWeek": 16,
   "events": [
     {
@@ -275,7 +275,7 @@ POOL.sync = {
       "game": "2026_08_TEN_CIN",
       "team": "CIN",
       "qtr": "2",
-      "desc": "(:23) 9-J.Burrow pass short left to 84-J.Endries for 1 yard, TOUCHDOWN.",
+      "desc": "(:24) 9-J.Burrow pass short left to 84-J.Endries for 1 yard, TOUCHDOWN.",
       "id": "00-0041116",
       "kind": "pass"
     },
