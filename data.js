@@ -4,7 +4,7 @@
  */
 const POOL = {
   season: 2026,
-  updated: "2026-12-31",
+  updated: "2027-01-01",
   buyIn: { base: 20, perTd: 10 },
   rules: [
     "Buy in for everyone: $20 base + $10 per TD scored.",
@@ -114,8 +114,8 @@ const POOL = {
 // --- BEGIN SYNC (rewritten by scripts/sync.py; do not hand-edit) ---
 POOL.sync = {
   "source": "nflverse play_by_play_2026",
-  "ran": "2026-12-31T17:45:44+00:00",
-  "throughWeek": 16,
+  "ran": "2027-01-01T17:59:15+00:00",
+  "throughWeek": 17,
   "events": [
     {
       "week": 1,
